@@ -25,6 +25,9 @@ SUMIF(): Calculated the total price of products in the Electronics category.
 COUNTIF(): Counted products with a price below $100.
 
 Text Functions
+
 LEFT(): Extracted the first 2 characters of Product ID to create the Day column.
+
 RIGHT(): Extracted the last 2 characters of Product ID to create the Country Code column.
+
 MID(): Extracted characters 4 to 6 of Product ID to create the Month column.
